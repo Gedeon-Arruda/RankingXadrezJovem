@@ -1,5 +1,33 @@
 {
-  "generated_at": 1798030623201,
-  "count": 0,
-  "players": []
+  "generated_at": 1798117275282,
+  "count": 1,
+  "players": [
+    {
+      "username": "mendesaf8",
+      "name": "Sem nome registrado",
+      "profile": "https://lichess.org/@/mendesaf8",
+      "title": null,
+      "country_code": null,
+      "blitz": 869,
+      "bullet": 1500,
+      "rapid": 1500,
+      "blitz_peak": 869,
+      "bullet_peak": 1500,
+      "rapid_peak": 1500,
+      "seenAt": 1797023329588,
+      "country_name": null,
+      "blitz_country_rank": null,
+      "bullet_country_rank": null,
+      "rapid_country_rank": null,
+      "blitz_diff": 0,
+      "bullet_diff": 0,
+      "rapid_diff": 0,
+      "position": 1,
+      "position_change": null,
+      "position_arrow": null,
+      "blitz_status": "manteve",
+      "bullet_status": "manteve",
+      "rapid_status": "manteve"
+    }
+  ]
 }
